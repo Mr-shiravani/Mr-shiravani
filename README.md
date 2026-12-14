@@ -2,7 +2,7 @@
   <table border="0" cellpadding="0" cellspacing="0">
     <tr>
       <td>
-        <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3500&pause=500&color=00b3b0&center=true&vCenter=true&width=450&lines=Hi+%F0%9F%91%8B;18+years+old;Frontend+%7C+Backend+Developer" alt="Typing SVG" />
+        <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3500&pause=500&color=00b3b0&center=true&vCenter=true&width=450&lines=Hi+%F0%9F%91%8B;19+years+old;Frontend+%7C+Backend+Developer" alt="Typing SVG" />
       </td>
       <td width="50%" align="center">
         <img src="https://raw.githubusercontent.com/Mr-shiravani/Mr-shiravani/main/assets/photo.webp" width="70%" alt="Profile Picture" />
